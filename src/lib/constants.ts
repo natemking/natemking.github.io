@@ -73,8 +73,12 @@ const ioBadges: Record<string, TechType> = {
     },
     typescript: {
         name: 'Typescript',
-        url: 'https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff'
-    }
+        url: 'https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff',
+    },
+    reactRouter: {
+        name: 'React Router',
+        url: 'https://img.shields.io/badge/React_Router-CA4245?logo=react-router&logoColor=white',
+    },
 };
 
 const {
@@ -92,10 +96,20 @@ const {
     prisma,
     shadCn,
     tailwind,
-    typescript
+    typescript,
+    reactRouter,
 } = ioBadges;
 
 export const selectedWork: Work[] = [
+    {
+        appName: 'Comcast Business Mobile Portal',
+        company: 'Comcast Business',
+        description:
+            'Rebuilding the Comcast Business Mobile portal using React Router 7 and TypeScript, replacing legacy workflows with a modern frontend architecture. Implemented type-safe loaders, actions, and nested routing to streamline client-server data synchronization and eliminate request waterfalls across account and device management flows. Engineered reusable, accessible (A11y) UI components and standardized linting and testing patterns to improve maintainability and support rapid team delivery. Partnered with product, UX, and backend teams to integrate enterprise telecom APIs into responsive self-service workflows for business customers.',
+        id: 7,
+        tech: [reactRouter, typescript, tailwind],
+        year: 2026,
+    },
     {
         appName: 'Circleline Cruises Landing Page Campaign',
         company: 'Circleline Sightseeing Cruises',
@@ -104,7 +118,7 @@ export const selectedWork: Work[] = [
         id: 6,
         tech: [next, typescript, tailwind, shadCn, contentful],
         year: 2026,
-        url: 'https://www.circleline.com/cruise/sightseeing-cruises'
+        url: 'https://www.circleline.com/cruise/sightseeing-cruises',
     },
     {
         appName: 'SCAG Dealer Portal',
@@ -115,7 +129,7 @@ export const selectedWork: Work[] = [
         isInternal: true,
         tech: [next, typescript, tailwind, shadCn, prisma, azure],
         year: 2025,
-        url: 'https://www.scagdistributors.com'
+        url: 'https://www.scagdistributors.com',
     },
     {
         appName: 'ClaimPro',
@@ -136,7 +150,7 @@ export const selectedWork: Work[] = [
         isInternal: true,
         tech: [next, typescript, tailwind, daisyUi, openApi, azure],
         year: 2023,
-        url: 'https://mycitc.com/'
+        url: 'https://mycitc.com/',
     },
     {
         appName: 'When To Test',
@@ -147,7 +161,7 @@ export const selectedWork: Work[] = [
         isSunset: true,
         tech: [next, typescript, tailwind, mui, contentful, aws],
         year: 2022,
-        url: 'https://web.archive.org/web/20231211005638/https://whentotest.org/'
+        url: 'https://web.archive.org/web/20231211005638/https://whentotest.org/',
     },
     {
         appName: 'VinU',
@@ -157,20 +171,19 @@ export const selectedWork: Work[] = [
         id: 1,
         tech: [html, css, javascript, liferay],
         year: 2021,
-        url: 'https://www.vinu.edu/'
+        url: 'https://www.vinu.edu/',
     },
 ];
-
 
 export const socials: Social[] = [
     {
         handle: 'natemking',
-        name: 'LinkedIn', 
-        url: 'https://www.linkedin.com/in/natemking'
+        name: 'LinkedIn',
+        url: 'https://www.linkedin.com/in/natemking',
     },
     {
         handle: '@natemking',
-        name: 'GitHub', 
-        url: 'https://github.com/natemking'
+        name: 'GitHub',
+        url: 'https://github.com/natemking',
     },
-]
+];

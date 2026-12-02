@@ -187,16 +187,28 @@ export default function Home(): React.JSX.Element {
 
                         <div className='mt-8 flex flex-col justify-end space-y-6 sm:space-y-8 lg:col-span-2 lg:mt-0'>
                             <div className='space-y-4'>
-                                <div className='font-mono text-sm text-muted-foreground'>
-                                    CURRENTLY
-                                </div>
-                                <div className='space-y-2'>
-                                    <div className='text-foreground'>Sr UI Developer</div>
-                                    <div className='text-muted-foreground'>@ Xtivia</div>
-                                    <div className='text-xs text-muted-foreground'>
-                                        2021 — Present
+                               <div className='space-y-1'>
+                                    <div className='font-mono text-sm text-muted-foreground'>
+                                        CURRENT
                                     </div>
-                                </div>
+                                    <div >
+                                        <div className='text-foreground'>Frontend Developer IV</div>
+                                        <div className='text-muted-foreground'>@ Comcast</div>
+                                        <div className='text-xs text-muted-foreground'>
+                                            2026 — Present
+                                        </div>
+                                    </div>
+                               </div>
+                               <div className='space-y-1'>
+                                    <div className='font-mono text-sm text-muted-foreground'>PAST</div>
+                                    <div>
+                                        <div className='text-foreground'>Sr UI Developer</div>
+                                        <div className='text-muted-foreground'>@ Xtivia</div>
+                                        <div className='text-xs text-muted-foreground'>
+                                            2021 — 2026
+                                        </div>
+                                    </div>
+                               </div>
                             </div>
 
                             <div className='space-y-4'>
